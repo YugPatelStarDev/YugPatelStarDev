@@ -1,7 +1,7 @@
 <h1 align="center">⚡ WELCOME TO YUG'S GITHUB ⚡</h1>
- 
 
- 
+
+
 <!-- New readme File  -->
 <!--
   ██████╗░███████╗░█████╗░██████╗░███████╗██████╗░░██████╗
@@ -31,7 +31,7 @@
 
   <!-- ULTIMATE ANIMATED STATS DASHBOARD: Live, Multi-Column with Enhanced APIs -->
   <div align="center">
-  
+
    <table style="width: 100%; border-collapse: collapse; margin: 20px 0">
       <tr>
         <td
@@ -161,7 +161,7 @@
       <tr>
         <td align="center" width="100">
           <img
-            src="https://techstack-generator.vercel.app/js-icon.svg"
+            src="https://skillicons.dev/icons?i=js"
             alt="JavaScript"
             width="80"
             height="80"
@@ -172,7 +172,7 @@
         </td>
         <td align="center" width="100">
           <img
-            src="https://techstack-generator.vercel.app/cpp-icon.svg"
+            src="https://skillicons.dev/icons?i=cpp"
             alt="C++"
             width="80"
             height="80"
@@ -183,7 +183,7 @@
         </td>
         <td align="center" width="100">
           <img
-            src="https://techstack-generator.vercel.app/python-icon.svg"
+            src="https://skillicons.dev/icons?i=python"
             alt="Python"
             width="80"
             height="80"
@@ -194,7 +194,7 @@
         </td>
         <td align="center" width="100">
           <img
-            src="https://techstack-generator.vercel.app/mysql-icon.svg"
+            src="https://skillicons.dev/icons?i=mysql"
             alt="MySQL"
             width="80"
             height="80"
@@ -205,7 +205,7 @@
         </td>
         <td align="center" width="100">
           <img
-            src="https://techstack-generator.vercel.app/react-icon.svg"
+            src="https://skillicons.dev/icons?i=react"
             alt="React"
             width="80"
             height="80"
@@ -215,28 +215,28 @@
           />
         </td>
       </tr>
-     
+
 
 </tr>
 
 <tr>
   <td align="center" width="100">
-    <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="80" height="80" />
+    <img src="https://skillicons.dev/icons?i=aws" alt="AWS" width="80" height="80" />
     <br /><b>AWS</b><br />
     <img src="https://img.shields.io/badge/Future-6a11cb?style=flat-square" />
   </td>
   <td align="center" width="100">
-    <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="80" height="80" />
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="80" height="80" />
     <br /><b>GitHub</b><br />
     <img src="https://img.shields.io/badge/Expert-FFD700?style=flat-square" />
   </td>
   <td align="center" width="100">
-    <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="REST API" width="80" height="80" />
+    <img src="https://img.shields.io/badge/REST_API-1572B6?style=flat-square&logo=swagger&logoColor=white" alt="REST API" width="80" height="80" />
     <br /><b>REST API</b><br />
     <img src="https://img.shields.io/badge/Learning-2575fc?style=flat-square" />
   </td>
   <td align="center" width="100">
-    <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="Nginx" width="80" height="80" />
+    <img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" width="80" height="80" />
     <br /><b>Nginx</b><br />
     <img src="https://img.shields.io/badge/Future-6a11cb?style=flat-square" />
   </td>
@@ -322,7 +322,7 @@
       alt="Streaks"
     />
   </div>
-  
+
   <details open>
     <summary><b>📈 Contribution Metrics</b></summary>
     <br />
@@ -386,7 +386,6 @@
 
 ---
 
-
 <!--  ## 📈 Contribution Graph
 
 <p align="center">
@@ -426,7 +425,3 @@
 
 
 ![GitHub GIF](githubgif.gif)
-
-  
-
- 
